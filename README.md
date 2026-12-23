@@ -1,6 +1,6 @@
 <h1 align="center">Hello, I'm Riyaz 👋</h1>
 
-<p align="center">I'm an aspiring cybersecurity enthusiant interested in 
+<p align="center">I'm an aspiring cybersecurity enthusiast interested in 
 pursuing penetration testing and offensive security.</p>
 
 ### 📖 Interests:
@@ -36,11 +36,28 @@ Argon2id.
 
 ### 🔨 Skills & Tools:
 
-- **Languages**: C · Python · Go · JavaScript · HTML/CSS · SQL  
-- **Dev Tools**: Git · VS Code · Docker  
-- **Sec Tools**: Burp Suite · Wireshark
+#### **Languages**: 
+  <p>
+    <img src="https://img.badges.sh/-C-00599C?style=for-the-badge&logo=c&logoColor=white&labelColor=00599C" alt="C" />
+    <img src="https://img.badges.sh/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=3776AB" alt="Python" />
+    <img src="https://img.badges.sh/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=00ADD8&messageTextColor=white" alt="Go" />
+    <img src="https://img.badges.sh/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=F7DF1E" alt="JavaScript" />
+    <img src="https://img.badges.sh/-SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=4169E1" alt="SQL" />
+  </p>
+
+#### **Dev Tools**:
+  <p>
+    <img src="https://img.badges.sh/-Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=F05032&messageTextColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsPSJ3aGl0ZSI+PHRpdGxlPlZpc3VhbCBTdHVkaW8gQ29kZTwvdGl0bGU+PHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg==&logoColor=white" alt="VS Code" />
+    <img src="https://img.badges.sh/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=2496ED&messageTextColor=white" alt="Docker" />
+  </p>
+
+#### **Sec Tools**:
+  <p>
+    <img src="https://img.badges.sh/-Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=FF6633&messageTextColor=white" alt="Burp Suite" />
+    <img src="https://img.badges.sh/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=1679A7" alt="Wireshark" />
+  </p>
 
 ### 🌐 Find Me Elsewhere
 
 [Monospace](https://monospace.lol/) | [Github](https://github.com/Healthboost213) | [LinkedIn](https://www.linkedin.com/in/mohammed-riyaz-406646416/)
-
